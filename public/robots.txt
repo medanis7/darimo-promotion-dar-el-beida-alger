@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://darimo-promotion.pages.dev/sitemap.xml

@@ -1,0 +1,325 @@
+{
+  "meta": {
+    "brand": "Darimo",
+    "brandFull": "Darimo Promotion",
+    "logo": "images/client/profile.jpg",
+    "projectName": "darimo-promotion",
+    "siteUrl": "https://darimo-promotion.pages.dev",
+    "ogImage": "images/stock/hero-algiers.jpg",
+    "title": {
+      "fr": "Darimo Promotion — Appartements, duplex et triplex à Alger",
+      "ar": "داريمو للترقية العقارية — شقق، دوبلكس وتريبلكس بالجزائر العاصمة"
+    },
+    "description": {
+      "fr": "Darimo Promotion vous accompagne pour trouver votre appartement à Alger : +9 sites, appartements F2 à F5, duplex et triplex, réservations et suivi personnalisé.",
+      "ar": "داريمو للترقية العقارية ترافقكم لإيجاد شقتكم في الجزائر العاصمة: أكثر من 9 مواقع، شقق من F2 إلى F5، دوبلكس وتريبلكس، مع الحجوزات والمتابعة الشخصية."
+    }
+  },
+  "contact": {
+    "phones": ["+213 775 09 21 95", "+213 558 47 36 83", "+213 772 23 30 93"],
+    "phonesDisplay": ["0775 09 21 95", "0558 47 36 83", "0772 23 30 93"],
+    "whatsapp": ["+213 699 04 70 18", "+213 665 95 82 91"],
+    "whatsappPrimary": "213699047018",
+    "whatsappSecondary": "213665958291",
+    "email": "darimmo.contac@gmail.com",
+    "instagram": "https://www.instagram.com/darimo.promotion/",
+    "instagramHandle": "@Darimo.promotion",
+    "tiktok": "https://www.tiktok.com/@darimo793",
+    "facebookLabel": "Darimo",
+    "address": {
+      "fr": "Dar El Beïda, Alger, Algérie (P6G6+5HH)",
+      "ar": "الدار البيضاء، الجزائر العاصمة، الجزائر (P6G6+5HH)"
+    }
+  },
+  "a11y": {
+    "skip": { "fr": "Aller au contenu", "ar": "الانتقال إلى المحتوى" }
+  },
+  "brands": {
+    "name": { "fr": "Darimo", "ar": "داريمو" },
+    "sub": { "fr": "Promotion", "ar": "للترقية العقارية" }
+  },
+  "topbar": {
+    "callLabel": { "fr": "Appelez-nous", "ar": "اتصلوا بنا" },
+    "followLabel": { "fr": "Suivez-nous", "ar": "تابعونا" }
+  },
+  "nav": {
+    "links": [
+      { "id": "sites", "fr": "Nos sites", "ar": "مواقعنا" },
+      { "id": "typologies", "fr": "Typologies", "ar": "أنواع الشقق" },
+      { "id": "prestations", "fr": "Prestations", "ar": "التجهيزات" },
+      { "id": "interieurs", "fr": "Intérieurs", "ar": "الديكور" },
+      { "id": "processus", "fr": "Comment ça marche", "ar": "كيف نعمل" },
+      { "id": "faq", "fr": "FAQ", "ar": "أسئلة شائعة" }
+    ],
+    "cta": { "fr": "Réserver", "ar": "احجز الآن" },
+    "menuLabel": { "fr": "Ouvrir le menu", "ar": "فتح القائمة" },
+    "langSwitch": { "label": "العربية", "aria": "Passer en arabe" }
+  },
+  "hero": {
+    "image": "images/stock/hero-algiers.jpg",
+    "imageTag": { "fr": "Photo d'illustration", "ar": "صورة توضيحية" },
+    "imageAlt": { "fr": "Résidence contemporaine au crépuscule (photo d'illustration)", "ar": "إقامة عصرية عند الغسق (صورة توضيحية)" },
+    "badge": { "fr": "+9 sites à Alger", "ar": "أكثر من 9 مواقع بالجزائر العاصمة" },
+    "titleA": {
+      "fr": "Alger t'appelle. Trouvez votre appart en toute simplicité.",
+      "ar": "الجزائر تناديك. اعثر على شقتك بكل سهولة."
+    },
+    "highlight": { "fr": "avec Darimo", "ar": "مع داريمو" },
+    "subtitle": {
+      "fr": "Appartements F2 à F5, duplex et triplex dans les quartiers les plus recherchés de la capitale. Un seul interlocuteur, de la première question jusqu'aux clés.",
+      "ar": "شقق من F2 إلى F5، دوبلكس وتريبلكس في أرقى وأكثر أحياء العاصمة طلباً. متحدث واحد يرافقكم من أول سؤال إلى غاية استلام المفاتيح."
+    },
+    "primaryCta": { "fr": "Réserver sur WhatsApp", "ar": "احجز عبر واتساب" },
+    "secondaryCta": { "fr": "Découvrir nos sites", "ar": "اكتشف مواقعنا" },
+    "stats": [
+      { "value": "+9", "fr": "sites à Alger", "ar": "مواقع بالجزائر العاصمة" },
+      { "value": "F2 – F5", "fr": "appartements, duplex & triplex", "ar": "شقق، دوبلكس وتريبلكس" },
+      { "value": "Fév. 2027", "fr": "livraison visée à Hussein Dey*", "ar": "تسليم مستهدف بحسين داي*" },
+      { "value": "21,5 K", "fr": "communauté Instagram", "ar": "متابع على إنستغرام" }
+    ],
+    "statsNote": {
+      "fr": "* Objectif de livraison pour une sélection de F3/F4 à Hussein Dey, sous réserve des conditions du projet.",
+      "ar": "* موعد التسليم المستهدف لمجموعة مختارة من شقق F3/F4 بحسين داي، حسب شروط المشروع."
+    }
+  },
+  "marquee": {
+    "label": { "fr": "Nos secteurs à Alger", "ar": "أحياؤنا في الجزائر العاصمة" },
+    "items": {
+      "fr": ["Hussein Dey", "Ouled Fayet", "Dély Ibrahim", "Hydra", "El Mouradia", "Rouiba", "Alger", "Oum El Bouaghi"],
+      "ar": ["حسين داي", "أولاد فايت", "دالي إبراهيم", "حيدرة", "المرادية", "الرويبة", "الجزائر العاصمة", "أم البواقي"]
+    }
+  },
+  "sites": {
+    "eyebrow": { "fr": "Nos sites", "ar": "مواقعنا" },
+    "title": { "fr": "Plus de 9 sites, un seul point de contact", "ar": "أكثر من 9 مواقع… ونقطة تواصل واحدة" },
+    "subtitle": {
+      "fr": "De Hussein Dey à Ouled Fayet, en passant par Hydra et Dély Ibrahim, nous vous orientons vers le site qui correspond à votre recherche.",
+      "ar": "من حسين داي إلى أولاد فايت، مروراً بحيدرة ودالي إبراهيم، نوجهكم نحو الموقع الذي يناسب بحثكم."
+    },
+    "typesLabel": { "fr": "Typologies disponibles", "ar": "الأنواع المتوفرة" },
+    "typesDefault": { "fr": "F2 à F5 · Duplex · Triplex", "ar": "من F2 إلى F5 · دوبلكس · تريبلكس" },
+    "askCta": { "fr": "Demander les disponibilités", "ar": "استفسر عن المتوفر" },
+    "items": [
+      {
+        "id": "hussein-dey",
+        "name": { "fr": "Hussein Dey", "ar": "حسين داي" },
+        "badge": { "fr": "Livraison visée février 2027", "ar": "التسليم المستهدف فيفري 2027" },
+        "types": { "fr": "F3 / F4 (sélection) · autres typologies sur demande", "ar": "F3 / F4 (مجموعة مختارة) · أنواع أخرى عند الطلب" },
+        "note": {
+          "fr": "Objectif de livraison en février 2027 pour une sélection de F3/F4. Idéal pour préparer votre achat dès maintenant.",
+          "ar": "هدف التسليم في فبراير 2027 لمجموعة مختارة من شقق F3/F4. فرصة مثالية لتحضير شرائكم من الآن."
+        },
+        "featured": true
+      },
+      {
+        "id": "ouled-fayet",
+        "name": { "fr": "Ouled Fayet", "ar": "أولاد فايت" },
+        "badge": null,
+        "types": { "fr": "F2 à F5 · Duplex · Triplex", "ar": "من F2 إلى F5 · دوبلكس · تريبلكس" },
+        "note": { "fr": "Un secteur résidentiel prisé de la capitale, à découvrir selon les programmes disponibles.", "ar": "قطاع سكني مرغوب فيه بالعاصمة، اكتشفوه حسب البرامج المتوفرة." },
+        "featured": false
+      },
+      {
+        "id": "dely-ibrahim",
+        "name": { "fr": "Dély Ibrahim", "ar": "دالي إبراهيم" },
+        "badge": null,
+        "types": { "fr": "F2 à F5 · Duplex · Triplex", "ar": "من F2 إلى F5 · دوبلكس · تريبلكس" },
+        "note": { "fr": "Cadre de vie agréable et bien desservi, avec des typologies adaptées aux familles.", "ar": "إطار معيشي مريح وجيد التجهيز، بأنواع تناسب العائلات." },
+        "featured": false
+      },
+      {
+        "id": "hydra",
+        "name": { "fr": "Hydra", "ar": "حيدرة" },
+        "badge": null,
+        "types": { "fr": "F2 à F5 · Duplex · Triplex", "ar": "من F2 إلى F5 · دوبلكس · تريبلكس" },
+        "note": { "fr": "Une adresse centrale et recherchée pour un projet familial ou un investissement.", "ar": "عنوان مركزي ومرغوب فيه لمشروع عائلي أو للاستثمار." },
+        "featured": false
+      },
+      {
+        "id": "el-mouradia",
+        "name": { "fr": "El Mouradia", "ar": "المرادية" },
+        "badge": null,
+        "types": { "fr": "F2 à F5 · Duplex · Triplex", "ar": "من F2 إلى F5 · دوبلكس · تريبلكس" },
+        "note": { "fr": "Un quartier de prestige au cœur d'Alger, pour ceux qui recherchent l'exclusivité.", "ar": "حي عريق في قلب الجزائر العاصمة، لمن يبحث عن التميز." },
+        "featured": false
+      },
+      {
+        "id": "rouiba",
+        "name": { "fr": "Rouiba", "ar": "الرويبة" },
+        "badge": null,
+        "types": { "fr": "F2 à F5 · Duplex · Triplex", "ar": "من F2 إلى F5 · دوبلكس · تريبلكس" },
+        "note": { "fr": "À l'est d'Alger, une option pratique et accessible pour les familles.", "ar": "شرق الجزائر العاصمة، خيار عملي ومناسب للعائلات." },
+        "featured": false
+      },
+      {
+        "id": "autres-alger",
+        "name": { "fr": "Autres sites à Alger", "ar": "مواقع أخرى بالعاصمة" },
+        "badge": { "fr": "Sur demande", "ar": "عند الطلب" },
+        "types": { "fr": "Selon le programme", "ar": "حسب البرنامج" },
+        "note": { "fr": "D'autres sites sont régulièrement présentés. Parlez-nous de votre budget et de votre secteur idéal.", "ar": "نعرض بانتظام مواقع أخرى. حدثونا عن ميزانيتكم والحي الذي تفضلونه." },
+        "featured": false
+      },
+      {
+        "id": "oum-el-bouaghi",
+        "name": { "fr": "Oum El Bouaghi", "ar": "أم البواقي" },
+        "badge": { "fr": "Offres ponctuelles", "ar": "عروض ظرفية" },
+        "types": { "fr": "Selon le programme", "ar": "حسب البرنامج" },
+        "note": { "fr": "Hors wilaya d'Alger, des offres sont parfois proposées. Contactez-nous pour connaître les disponibilités.", "ar": "خارج ولاية الجزائر، نقدم أحياناً عروضاً خاصة. تواصلوا معنا لمعرفة المتوفر." },
+        "featured": false
+      }
+    ]
+  },
+  "typologies": {
+    "eyebrow": { "fr": "Typologies", "ar": "أنواع الشقق" },
+    "title": { "fr": "Un logement pour chaque projet de vie", "ar": "سكن يناسب كل مشروع حياة" },
+    "subtitle": {
+      "fr": "Du premier appartement au triplex familial, choisissez la surface et l'organisation qui vous conviennent.",
+      "ar": "من الشقة الأولى إلى التريبلكس العائلي، اختاروا المساحة والتنظيم اللذين يناسبانكم."
+    },
+    "items": [
+      { "code": "F2", "units": { "fr": "2 pièces", "ar": "غرفتان" }, "desc": { "fr": "Compact et fonctionnel, idéal pour un premier achat ou un investissement locatif.", "ar": "عملي ومريح، مثالي للشراء الأول أو للاستثمار الإيجاري." } },
+      { "code": "F3", "units": { "fr": "3 pièces", "ar": "3 غرف" }, "desc": { "fr": "Le bon équilibre pour un jeune couple ou une petite famille.", "ar": "التوازن المثالي للزوجين الشابين أو لعائلة صغيرة." } },
+      { "code": "F4", "units": { "fr": "4 pièces", "ar": "4 غرف" }, "desc": { "fr": "Des espaces généreux pour une famille qui s'agrandit.", "ar": "مساحات واسعة لعائلة تنمو." } },
+      { "code": "F5", "units": { "fr": "5 pièces", "ar": "5 غرف" }, "desc": { "fr": "Le grand confort pour les familles nombreuses.", "ar": "الراحة الكبيرة للعائلات الكبيرة." } },
+      { "code": "Duplex", "units": { "fr": "Deux niveaux", "ar": "طابقان" }, "desc": { "fr": "Deux niveaux reliés par un escalier privé, pour séparer vie de jour et espace intime.", "ar": "طابقان يربطهما درج خاص، لفصل فضاء النهار عن الفضاء الحميمي." } },
+      { "code": "Triplex", "units": { "fr": "Trois niveaux", "ar": "ثلاثة طوابق" }, "desc": { "fr": "L'exception : trois niveaux et une vraie sensation de maison en plein Alger.", "ar": "الاستثناء: ثلاثة طوابق وإحساس حقيقي ببيت مستقل في قلب الجزائر العاصمة." } }
+    ],
+    "disclaimer": {
+      "fr": "Les typologies disponibles varient selon le site et l'avancement du programme. Nous vous confirmons ce qui est disponible pour votre recherche.",
+      "ar": "الأنواع المتوفرة تختلف حسب الموقع وتقدم البرنامج. نؤكد لكم ما هو متاح حسب بحثكم."
+    }
+  },
+  "prestations": {
+    "eyebrow": { "fr": "Prestations & équipements", "ar": "التجهيزات والخدمات" },
+    "title": { "fr": "Le confort pensé dans les moindres détails", "ar": "راحة مدروسة في أدق التفاصيل" },
+    "subtitle": {
+      "fr": "Les résidences Darimo sont conçues pour un quotidien simple, sûr et agréable.",
+      "ar": "صممت إقامات داريمو لحياة يومية سهلة وآمنة ومريحة."
+    },
+    "items": [
+      { "icon": "elevator", "title": { "fr": "Ascenseurs", "ar": "مصاعد" }, "desc": { "fr": "Accès facilité à tous les niveaux, pour les familles comme pour les aînés.", "ar": "وصول سهل إلى جميع الطوابق، للعائلات وكبار السن على حد سواء." } },
+      { "icon": "kitchen", "title": { "fr": "Cuisines équipées", "ar": "مطابخ مجهزة" }, "desc": { "fr": "Des espaces cuisine prêts à vivre, pensés pour le quotidien.", "ar": "مطابخ جاهزة للاستعمال، مدروسة للحياة اليومية." } },
+      { "icon": "climate", "title": { "fr": "Chauffage central & climatisation", "ar": "تدفئة مركزية وتكييف" }, "desc": { "fr": "Un confort thermique toute l'année, été comme hiver.", "ar": "راحة حرارية طوال السنة، صيفاً وشتاءً." } },
+      { "icon": "parking", "title": { "fr": "Parkings souterrains", "ar": "مواقف سيارات تحت أرضية" }, "desc": { "fr": "Garez votre véhicule en sécurité, à l'abri des intempéries.", "ar": "أوقفوا سياراتكم بأمان، بعيداً عن تقلبات الطقس." } },
+      { "icon": "water", "title": { "fr": "Bâches à eau / réservoirs", "ar": "خزانات مياه" }, "desc": { "fr": "Une réserve d'eau pour plus de sérénité au quotidien.", "ar": "احتياطي من الماء لمزيد من الطمأنينة اليومية." } },
+      { "icon": "shield", "title": { "fr": "Réservations encadrées", "ar": "حجوزات مؤطرة" }, "desc": { "fr": "Un accompagnement clair à chaque étape, de la visite au dossier de réservation.", "ar": "مرافقة واضحة في كل مرحلة، من الزيارة إلى ملف الحجز." } }
+    ],
+    "image": "images/stock/site-residence.jpg",
+    "imageAlt": { "fr": "Résidence contemporaine (photo d'illustration)", "ar": "إقامة عصرية (صورة توضيحية)" },
+    "imageTag": { "fr": "Photo d'illustration — non contractuelle", "ar": "صورة توضيحية — غير تعاقدية" }
+  },
+  "interieurs": {
+    "eyebrow": { "fr": "Intérieurs", "ar": "الديكور الداخلي" },
+    "title": { "fr": "Un aperçu de l'esprit Darimo", "ar": "لمحة عن روح داريمو" },
+    "subtitle": {
+      "fr": "Des volumes lumineux, des matières chaleureuses et des finitions soignées : l'esprit de nos logements en images.",
+      "ar": "مساحات مضيئة، مواد دافئة ولمسات نهائية متقنة: روح مساكننا في صور."
+    },
+    "note": {
+      "fr": "Photos d'illustration (non contractuelles). Les photos réelles des projets Darimo seront ajoutées au fur et à mesure de leur avancement.",
+      "ar": "صور توضيحية (غير تعاقدية). ستضاف الصور الحقيقية لمشاريع داريمو تدريجياً مع تقدمها."
+    },
+    "items": [
+      { "image": "images/stock/interior-living.jpg", "alt": { "fr": "Séjour lumineux ouvert sur la cuisine (illustration)", "ar": "صالة مضيئة مفتوحة على المطبخ (توضيحي)" }, "title": { "fr": "Séjour ouvert", "ar": "صالة مفتوحة" }, "desc": { "fr": "Des pièces de vie traversantes et lumineuses.", "ar": "فضاءات معيشة مضيئة ومتقابلة." } },
+      { "image": "images/stock/interior-kitchen.jpg", "alt": { "fr": "Cuisine équipée moderne (illustration)", "ar": "مطبخ مجهز عصري (توضيحي)" }, "title": { "fr": "Cuisine équipée", "ar": "مطبخ مجهز" }, "desc": { "fr": "Prête à l'emploi, pour cuisiner et recevoir.", "ar": "جاهز للاستعمال، للطبخ والاستقبال." } },
+      { "image": "images/stock/interior-bedroom.jpg", "alt": { "fr": "Salon familial chaleureux (illustration)", "ar": "صالون عائلي دافئ (توضيحي)" }, "title": { "fr": "Esprit familial", "ar": "روح عائلية" }, "desc": { "fr": "Des espaces pensés pour partager.", "ar": "فضاءات مدروسة للمشاركة." } },
+      { "image": "images/stock/interior-bathroom.jpg", "alt": { "fr": "Salle de bain moderne (illustration)", "ar": "حمام عصري (توضيحي)" }, "title": { "fr": "Finitions soignées", "ar": "لمسات متقنة" }, "desc": { "fr": "Des matériaux durables et faciles à entretenir.", "ar": "مواد متينة وسهلة الصيانة." } }
+    ]
+  },
+  "process": {
+    "eyebrow": { "fr": "Comment ça marche", "ar": "كيف نعمل" },
+    "title": { "fr": "Votre projet, en 4 étapes simples", "ar": "مشروعكم في 4 خطوات بسيطة" },
+    "subtitle": {
+      "fr": "Pas de dossier compliqué ni de jargon : vous nous dites ce que vous cherchez, nous faisons le reste.",
+      "ar": "لا ملفات معقدة ولا مصطلحات صعبة: أخبرونا بما تبحثون عنه ونحن نتكفل بالباقي."
+    },
+    "steps": [
+      { "n": "01", "title": { "fr": "Vous nous contactez", "ar": "تتواصلون معنا" }, "desc": { "fr": "Par WhatsApp, téléphone ou via le formulaire. Dites-nous en quelques mots ce que vous cherchez.", "ar": "عبر واتساب أو الهاتف أو النموذج. أخبرونا باختصار عما تبحثون عنه." } },
+      { "n": "02", "title": { "fr": "Nous ciblons ensemble", "ar": "نحدد معاً" }, "desc": { "fr": "Type de logement, secteur, délai de livraison : nous sélectionnons les sites qui vous correspondent.", "ar": "نوع السكن، الحي، موعد التسليم: نختار لكم المواقع التي تناسبكم." } },
+      { "n": "03", "title": { "fr": "Visite & présentation", "ar": "الزيارة والعرض" }, "desc": { "fr": "Nous vous présentons le programme, les plans et les prestations, puis organisons la visite.", "ar": "نعرض عليكم البرنامج والمخططات والتجهيزات، ثم ننظم الزيارة." } },
+      { "n": "04", "title": { "fr": "Réservation & suivi", "ar": "الحجز والمتابعة" }, "desc": { "fr": "Vous constituons votre dossier de réservation et restons à vos côtés jusqu'à la remise des clés.", "ar": "نعد لكم ملف الحجز ونبقى إلى جانبكم إلى غاية تسليم المفاتيح." } }
+    ],
+    "cta": { "fr": "Commencer ma recherche", "ar": "ابدأ بحثي الآن" },
+    "image": "images/stock/key-handover.jpg",
+    "imageAlt": { "fr": "Maquette de maison et clés (photo d'illustration)", "ar": "مجسم بيت ومفاتيح (صورة توضيحية)" },
+    "imageTag": { "fr": "Photo d'illustration", "ar": "صورة توضيحية" }
+  },
+  "reservation": {
+    "eyebrow": { "fr": "Réservation", "ar": "الحجز" },
+    "title": { "fr": "Parlez-nous de votre projet", "ar": "حدثونا عن مشروعكم" },
+    "subtitle": {
+      "fr": "Remplissez ce court formulaire : votre demande est préparée automatiquement et envoyée sur WhatsApp. Vous pouvez aussi nous écrire par e-mail ou nous appeler.",
+      "ar": "املؤوا هذا النموذج القصير: يُحضَّر طلبكم تلقائياً ويُرسل عبر واتساب. يمكنكم أيضاً مراسلتنا بالبريد الإلكتروني أو الاتصال بنا."
+    },
+    "fields": {
+      "name": { "fr": "Nom et prénom", "ar": "الاسم واللقب" },
+      "namePh": { "fr": "Ex. : Amine Benali", "ar": "مثال: أمين بن علي" },
+      "phone": { "fr": "Téléphone", "ar": "رقم الهاتف" },
+      "phonePh": { "fr": "Ex. : 0555 00 00 00", "ar": "مثال: 0555 00 00 00" },
+      "type": { "fr": "Type de logement", "ar": "نوع السكن" },
+      "typePh": { "fr": "Choisir une typologie", "ar": "اختر النوع" },
+      "typeOptions": {
+        "fr": ["F2", "F3", "F4", "F5", "Duplex", "Triplex", "Je ne sais pas encore"],
+        "ar": ["F2", "F3", "F4", "F5", "دوبلكس", "تريبلكس", "لم أحدد بعد"]
+      },
+      "site": { "fr": "Site souhaité", "ar": "الموقع المطلوب" },
+      "sitePh": { "fr": "Choisir un site", "ar": "اختر موقعاً" },
+      "siteOther": { "fr": "Peu importe / à définir avec vous", "ar": "لا يهم / نحدده معكم" },
+      "message": { "fr": "Votre message (facultatif)", "ar": "رسالتكم (اختياري)" },
+      "messagePh": { "fr": "Budget indicatif, délai souhaité, questions…", "ar": "الميزانية التقريبية، الموعد المطلوب، أسئلتكم…" },
+      "submit": { "fr": "Envoyer ma demande sur WhatsApp", "ar": "إرسال طلبي عبر واتساب" },
+      "emailBtn": { "fr": "Envoyer par e-mail", "ar": "الإرسال بالبريد الإلكتروني" },
+      "callBtn": { "fr": "Appeler maintenant", "ar": "اتصل الآن" }
+    },
+    "requiredError": { "fr": "Merci de renseigner votre nom, votre téléphone et le type de logement.", "ar": "يرجى إدخال الاسم ورقم الهاتف ونوع السكن." },
+    "readyTitle": { "fr": "Votre demande est prête", "ar": "طلبكم جاهز" },
+    "readyText": {
+      "fr": "WhatsApp s'ouvre avec votre message pré-rempli. S'il ne s'ouvre pas, utilisez les boutons ci-dessous.",
+      "ar": "سيُفتح واتساب ورسالتكم معبأة مسبقاً. إذا لم يُفتح، استعملوا الأزرار أدناه."
+    },
+    "openWhatsapp": { "fr": "Ouvrir WhatsApp", "ar": "فتح واتساب" },
+    "openEmail": { "fr": "Envoyer par e-mail", "ar": "إرسال بالبريد" },
+    "newRequest": { "fr": "Nouvelle demande", "ar": "طلب جديد" },
+    "whatsappGreeting": { "fr": "Bonjour Darimo, je souhaite avoir des informations.", "ar": "مرحباً داريمو، أرغب في الحصول على معلومات." },
+    "whatsappLabels": {
+      "name": { "fr": "Nom", "ar": "الاسم" },
+      "phone": { "fr": "Téléphone", "ar": "الهاتف" },
+      "type": { "fr": "Type de logement", "ar": "نوع السكن" },
+      "site": { "fr": "Site souhaité", "ar": "الموقع المطلوب" },
+      "message": { "fr": "Message", "ar": "الرسالة" }
+    },
+    "emailSubject": { "fr": "Demande d'information — Darimo Promotion", "ar": "طلب معلومات — داريمو للترقية العقارية" },
+    "aside": {
+      "title": { "fr": "Vous préférez parler à quelqu'un ?", "ar": "تفضلون التحدث مع شخص مباشرة؟" },
+      "text": { "fr": "Notre équipe répond en français, en arabe et en darija.", "ar": "فريقنا يجيب بالفرنسية والعربية والدارجة." },
+      "whatsappLabel": { "fr": "WhatsApp", "ar": "واتساب" },
+      "phoneLabel": { "fr": "Téléphone", "ar": "الهاتف" },
+      "emailLabel": { "fr": "E-mail", "ar": "البريد الإلكتروني" },
+      "addressLabel": { "fr": "Localisation", "ar": "الموقع" },
+      "hoursLabel": { "fr": "Disponibilité", "ar": "أوقات التواصل" },
+      "hours": { "fr": "Du samedi au jeudi, de 9h à 18h", "ar": "من السبت إلى الخميس، من 9 صباحاً إلى 6 مساءً" },
+      "instagramLabel": { "fr": "Instagram", "ar": "إنستغرام" }
+    }
+  },
+  "faq": {
+    "eyebrow": { "fr": "Questions fréquentes", "ar": "أسئلة شائعة" },
+    "title": { "fr": "Vous vous posez peut-être ces questions", "ar": "ربما تطرحون هذه الأسئلة" },
+    "items": [
+      { "q": { "fr": "Quels types de logements proposez-vous ?", "ar": "ما هي أنواع السكن التي تقترحونها؟" }, "a": { "fr": "Des appartements F2, F3, F4 et F5, ainsi que des duplex et des triplex, selon les programmes et les sites.", "ar": "شقق من F2 وF3 وF4 وF5، إضافة إلى دوبلكس وتريبلكس، حسب البرامج والمواقع." } },
+      { "q": { "fr": "Dans quels quartiers d'Alger êtes-vous présents ?", "ar": "في أي أحياء بالجزائر العاصمة تتواجدون؟" }, "a": { "fr": "Nous disposons de plus de 9 sites à Alger, notamment à Hussein Dey, Ouled Fayet, Dély Ibrahim, Hydra, El Mouradia et Rouiba. Des offres ponctuelles existent aussi hors wilaya, comme à Oum El Bouaghi.", "ar": "لدينا أكثر من 9 مواقع بالجزائر العاصمة، خاصة بحسين داي وأولاد فايت ودالي إبراهيم وحيدرة والمرادية والرويبة. كما توجد عروض ظرفية خارج الولاية، مثل أم البواقي." } },
+      { "q": { "fr": "Quand les logements seront-ils livrés ?", "ar": "متى سيتم تسليم المساكن؟" }, "a": { "fr": "À Hussein Dey, la livraison est visée pour février 2027 pour une sélection de F3/F4. Pour les autres sites, nous vous communiquons le délai lors de votre demande.", "ar": "بحسين داي، التسليم مستهدف في فبراير 2027 لمجموعة مختارة من شقق F3/F4. أما باقي المواقع فنخبركم بموعد التسليم عند استفساركم." } },
+      { "q": { "fr": "Comment réserver un logement ?", "ar": "كيف أحجز سكناً؟" }, "a": { "fr": "Envoyez-nous votre demande via le formulaire, WhatsApp ou téléphone. Nous vérifions les disponibilités, vous présentons le bien puis constituons ensemble votre dossier de réservation.", "ar": "أرسلوا لنا طلبكم عبر النموذج أو واتساب أو الهاتف. نتحقق من التوفر، نعرض عليكم العقار ثم نعد معاً ملف الحجز." } },
+      { "q": { "fr": "Puis-je visiter avant de réserver ?", "ar": "هل يمكنني الزيارة قبل الحجز؟" }, "a": { "fr": "Oui, nous organisons une visite ou une présentation détaillée du programme (plans, prestations, emplacement) selon l'avancement du projet.", "ar": "نعم، ننظم زيارة أو عرضاً مفصلاً للبرنامج (المخططات، التجهيزات، الموقع) حسب تقدم المشروع." } },
+      { "q": { "fr": "Les photos du site sont-elles celles des projets ?", "ar": "هل صور الموقع هي صور المشاريع الحقيقية؟" }, "a": { "fr": "Le logo est officiel. Les photos d'ambiance actuelles sont des illustrations : seules les photos réelles des projets vous engagent.", "ar": "الشعار رسمي. أما صور الأجواء الحالية فهي توضيحية: الصور الحقيقية للمشاريع وحدها هي المعتمدة." } }
+    ]
+  },
+  "footer": {
+    "tagline": { "fr": "Alger t'appelle, viens trouver ton appart en toute simplicité avec Darimo.", "ar": "الجزائر تناديك، اعثر على شقتك بكل سهولة مع داريمو." },
+    "linksTitle": { "fr": "Navigation", "ar": "التنقل" },
+    "contactTitle": { "fr": "Contact", "ar": "التواصل" },
+    "socialTitle": { "fr": "Réseaux sociaux", "ar": "شبكات التواصل" },
+    "rights": { "fr": "Darimo Promotion. Tous droits réservés.", "ar": "داريمو للترقية العقارية. جميع الحقوق محفوظة." },
+    "credit": { "fr": "Site vitrine — contenus et visuels à valider avec Darimo.", "ar": "موقع تعريفي — المحتويات والصور تُعتمد مع داريمو." },
+    "sticky": { "fr": "Réserver", "ar": "احجز" }
+  }
+}
