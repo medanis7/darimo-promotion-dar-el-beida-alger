@@ -181,7 +181,7 @@ html[lang="ar"] .eyebrow{letter-spacing:0;font-size:.9rem}
 .site-name{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:1.55rem;font-weight:600;color:var(--teal);line-height:1.15}
 html[lang="ar"] .site-name{font-family:'Tajawal',var(--sans);font-weight:800;font-size:1.35rem}
 .site-name svg{width:20px;height:20px;color:var(--gold-600);flex:none}
-.site-badge{flex:none;font-size:.72rem;font-weight:800;letter-spacing:.03em;background:var(--gold-50);color:#7A5630;border:1px solid var(--gold-200);padding:5px 11px;border-radius:999px;white-space:nowrap}
+.site-badge{align-self:flex-start;font-size:.72rem;font-weight:800;letter-spacing:.03em;background:var(--gold-50);color:#7A5630;border:1px solid var(--gold-200);padding:5px 12px;border-radius:999px;line-height:1.5}
 .site-types{font-size:.8rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--gold-600)}
 html[lang="ar"] .site-types{letter-spacing:0;font-size:.86rem}
 .site-note{color:var(--muted);font-size:.94rem;flex:1}
@@ -738,7 +738,7 @@ html[lang="ar"] .footer h4{letter-spacing:0;font-size:.92rem}
     hero.src = c.hero.image;
     hero.alt = t('hero.imageAlt');
     $('#heroStats').innerHTML = c.hero.stats.map(function(s){
-      return '<div class="stat"><div class="stat-value">' + esc(s.value) + '</div><div class="stat-label">' + esc(L(s)) + '</div></div>';
+      return '<div class="stat"><div class="stat-value"><span dir="ltr" style="unicode-bidi:isolate">' + esc(s.value) + '</span></div><div class="stat-label">' + esc(L(s)) + '</div></div>';
     }).join('');
     $('#sectorsList').innerHTML = c.marquee.items[state.lang].map(function(x){
       return '<li>' + esc(x) + '</li>';
@@ -750,10 +750,8 @@ html[lang="ar"] .footer h4{letter-spacing:0;font-size:.92rem}
     var pin = ICONS.pin, arrow = ICONS.arrow;
     $('#sitesGrid').innerHTML = c.sites.items.map(function(s){
       return '<article class="site-card reveal' + (s.featured ? ' featured' : '') + '">' +
-        '<div class="site-top">' +
-          '<h3 class="site-name">' + pin + '<span>' + esc(L(s.name)) + '</span></h3>' +
-          (s.badge ? '<span class="site-badge">' + esc(L(s.badge)) + '</span>' : '') +
-        '</div>' +
+        (s.badge ? '<span class="site-badge">' + esc(L(s.badge)) + '</span>' : '') +
+        '<h3 class="site-name">' + pin + '<span>' + esc(L(s.name)) + '</span></h3>' +
         '<div class="site-types">' + esc(L(s.types)) + '</div>' +
         '<p class="site-note">' + esc(L(s.note)) + '</p>' +
         '<button type="button" class="site-link" data-site="' + esc(s.id) + '"><span>' + esc(L(c.sites.askCta)) + '</span>' + arrow + '</button>' +
@@ -826,7 +824,7 @@ html[lang="ar"] .footer h4{letter-spacing:0;font-size:.92rem}
     var typeSel = $('#f-type'), siteSel = $('#f-site');
     var prevType = typeSel.value, prevSite = siteSel.value;
     var opts = f.typeOptions[state.lang];
-    typeSel.innerHTML = '<option value="" disabled' + (state.lang === 'fr' ? '' : '') + '>' + esc(L(f.typePh)) + '</option>' +
+    typeSel.innerHTML = '<option value="" disabled selected>' + esc(L(f.typePh)) + '</option>' +
       opts.map(function(o){ return '<option value="' + esc(o) + '">' + esc(o) + '</option>'; }).join('');
     if (prevType) typeSel.value = prevType;
     siteSel.innerHTML = c.sites.items.map(function(s){
